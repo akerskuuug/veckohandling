@@ -1,0 +1,10 @@
+{
+  "name": "veckohandling",
+  "version": "1.0.0",
+  "description": "Photo of the weekly meal note → filled cart at ICA, Willys, Hemköp, Coop or Mathem. Learns recipes, products and what runs out.",
+  "author": { "name": "Viktor Åkerskog", "url": "https://github.com/akerskuuug" },
+  "homepage": "https://github.com/akerskuuug/veckohandling",
+  "repository": "https://github.com/akerskuuug/veckohandling",
+  "license": "MIT",
+  "keywords": ["groceries", "ica", "willys", "coop", "mathem", "meal-planning", "sweden"]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "veckohandling",
+  "owner": { "name": "Viktor Åkerskog", "url": "https://github.com/akerskuuug" },
+  "metadata": { "description": "Turn the weekly meal note into a filled grocery cart at Swedish online grocers." },
+  "plugins": [
+    {
+      "name": "veckohandling",
+      "source": "./plugins/veckohandling",
+      "description": "Photo of the weekly meal note → filled cart at ICA, Willys, Hemköp, Coop or Mathem. Learns recipes, products and what runs out.",
+      "version": "1.0.0"
+    }
+  ]
+}
